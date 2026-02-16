@@ -1,0 +1,43 @@
+<HTML>
+<HEAD>
+</HEAD>
+<TITLE> Practical No.3
+</TITLE>
+<BODY>
+ <h2>My Favorite Fruits</h2>
+    <ul>
+        <li>Apple</li>
+        <li>Mango</li>
+        <li>Banana</li>
+    </ul>
+
+<h2>Steps to Make Tea</h2>
+    <ol>
+        <li>Boil water</li>
+        <li>Add tea leaves</li>
+        <li>Pour into cup</li>
+        <li>Add sugar and milk</li>
+    </ol>
+
+<h2>Computer Terms</h2>
+    <dl>
+        <dt>HTML</dt>
+        <dd>HyperText Markup Language, used to structure web pages.</dd>
+        <dt>CSS</dt>
+        <dd>Cascading Style Sheets, used for styling web pages.</dd>
+    </dl>
+
+ <a href="https://www.wikipedia.org" target="_blank">Visit Wikipedia </a><br>
+
+<img src=C:\Users\LENOVO\Desktop\images\rangoli.png>
+
+<marquee behavior="scroll" direction="left">
+        🌟 This is a scrolling marquee text! 🌟
+    </marquee>
+
+
+<H3 ALIGN="RIGHT"> ALVIYA SHEIKH
+<br>
+   CS25011</H3>
+</BODY>
+</HTML>
